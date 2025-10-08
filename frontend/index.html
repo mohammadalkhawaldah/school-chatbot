@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>مساعد المدرسة</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="chat-container">
+      <header class="chat-header">
+        <h1>مساعد المدرسة الذكي</h1>
+        <p>اسأل عن الرسوم، البرامج، النقل وغيرها من الخدمات.</p>
+      </header>
+
+      <section id="chat-log" class="chat-log" aria-live="polite"></section>
+
+      <div class="status-bar" id="status-bar" role="status" aria-live="polite"></div>
+
+      <form id="chat-form" class="chat-form" autocomplete="off">
+        <button type="button" id="mic-button" class="icon-button" aria-label="تشغيل أو إيقاف التسجيل الصوتي">
+          🎙️
+        </button>
+        <input
+          id="message-input"
+          name="message"
+          type="text"
+          placeholder="اكتب سؤالك هنا..."
+          required
+        />
+        <button type="submit" class="primary-button">إرسال</button>
+      </form>
+
+      <label class="speech-toggle">
+        <input type="checkbox" id="tts-toggle" checked />
+        تفعيل قراءة الإجابات صوتياً
+      </label>
+    </main>
+
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
